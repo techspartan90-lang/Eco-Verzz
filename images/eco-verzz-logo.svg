@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-labelledby="title desc">
+  <title id="title">ECO VERZZ Logo</title>
+  <desc id="desc">Eco Verzz globe, leaf, and wordmark logo.</desc>
+  <defs>
+    <linearGradient id="ecoGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#004c45"/>
+      <stop offset="0.45" stop-color="#1f8f2f"/>
+      <stop offset="1" stop-color="#a6d608"/>
+    </linearGradient>
+    <linearGradient id="ecoBlue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00809a"/>
+      <stop offset="1" stop-color="#9fdc68"/>
+    </linearGradient>
+    <radialGradient id="lens" cx="45%" cy="38%" r="62%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.2" stop-color="#31b56b"/>
+      <stop offset="0.55" stop-color="#004c45"/>
+      <stop offset="1" stop-color="#001d1f"/>
+    </radialGradient>
+  </defs>
+  <g transform="translate(36 8)">
+    <path d="M17 98C2 61 25 17 67 8c34-8 67 8 84 36" fill="none" stroke="url(#ecoGreen)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M155 57c19 23 20 58 1 82" fill="none" stroke="#8fc900" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="88" cy="83" r="52" fill="url(#ecoBlue)" stroke="#ffffff" stroke-width="7"/>
+    <path d="M48 78c10-11 26-18 40-18 14 0 29 7 41 20-12 8-28 10-42 6-13-3-25-5-39-8Z" fill="#e7ffd8" opacity="0.65"/>
+    <path d="M54 95c14 14 35 25 58 23 13-1 25-6 35-13-14 25-42 35-68 25-14-5-23-17-25-35Z" fill="#117b3d" opacity="0.85"/>
+    <path d="M83 37c13 4 25 12 34 24-13 3-28 2-41-3-8-4-15-9-21-16 9-5 18-7 28-5Z" fill="#2f8e28"/>
+    <path d="M106 47c-14 12-28 23-44 34" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="90" cy="86" r="24" fill="none" stroke="#ffffff" stroke-width="7"/>
+    <circle cx="90" cy="86" r="16" fill="url(#lens)"/>
+    <circle cx="98" cy="77" r="5" fill="#ffffff"/>
+    <path d="M132 44c5-21 22-33 49-31-6 23-22 37-47 42 9-10 20-20 35-31-14 5-26 11-37 20Z" fill="url(#ecoGreen)"/>
+    <path d="M46 58c15-2 28 6 34 22-15 2-29-5-35-21 11 5 21 11 28 20-8-10-17-17-27-21Z" fill="url(#ecoGreen)" stroke="#ffffff" stroke-width="4"/>
+    <path d="M135 100c16 4 26 17 27 36-17-4-28-17-29-35 8 7 15 16 20 27-3-11-9-20-18-28Z" fill="url(#ecoGreen)" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="44" cy="39" r="16" fill="none" stroke="url(#ecoGreen)" stroke-width="9"/>
+    <path d="M33 137h19l-15 20H18Z" fill="#00574c"/>
+    <path d="M121 137h18l18 20h-31Z" fill="#006251"/>
+    <path d="M78 143h31" stroke="#147b32" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(32 146)">
+    <text x="0" y="0" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="6" fill="#004c45">ECO</text>
+    <path d="M132-26c10-22 26-28 45-28-5 21-18 35-42 41 8-13 18-24 30-33-13 8-24 18-33 20Z" fill="url(#ecoGreen)"/>
+    <text x="194" y="0" font-family="Plus Jakarta Sans, Inter, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="6" fill="url(#ecoGreen)">VERZZ</text>
+  </g>
+</svg>
